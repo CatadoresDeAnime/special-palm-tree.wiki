@@ -107,17 +107,20 @@ Event {
 ### RouletteTriggered
 Params:
 - user
+
 Descripción:
 Se activa cuando el usuario presiona el botón de ruleta. El motor genera una opción random de la ruleta, envía la opción obtenida, genera un mensaje de información de la opción obtenida. Ejecuta las acciones de la opción obtenida
 
 ### ChangeActivePiece
 Params:
 - piece
+
 Descripción: se actualiza la pieza activa
 
 ### ReleasePiece
 Params:
 - piece
+
 Descripción:
 Se activa cuando el usuario baja una pieza al tablero. El motor genera todas las bolitas que tiviera la pieza, genera un mensaje de información con la pieza y la cantidad generada y se elimina la pieza de la mano.
 
