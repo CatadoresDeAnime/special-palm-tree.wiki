@@ -2,7 +2,7 @@
 
 
 ## Definición
-
+La información del juego en sí
 ```typescript
 Game {
 	board: Board
@@ -15,6 +15,9 @@ Game {
 	update: func
 	loop: func
 }
+```
+Todo lo que no va a cambiar en el transcurso del juego.
+```
 Contract {
 	beginTime: float
 	board: Board
