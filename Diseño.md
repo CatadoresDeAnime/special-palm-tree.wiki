@@ -16,13 +16,16 @@ Game {
 	loop: func
 }
 ```
-Todo lo que no va a cambiar en el transcurso del juego.
+**Contract:** Contiene la información que no va a cambiar en el transcurso del juego.
 ```
 Contract {
 	beginTime: float
 	board: Board
 	players: Player[]
 }
+```
+# Elementos del Juego
+```
 Board {
 	width: int
 	height: int
