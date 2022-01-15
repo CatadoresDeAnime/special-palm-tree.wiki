@@ -17,7 +17,12 @@ Game {
 	loop: func
 }
 ```
+## `init`
+Inicia el juego, en esta función se tomaría en cuenta si será un juego en línea o local, inicializando el entorno correspondiente a cada tipo de juego.
 ## `update`
+Revisar cuánto tiempo ha pasado desde la última vez que se actualizó el juego. Mandaría a llamar a los update de cada elemento del juego.
+## `loop`
+Para testear
 **Contract:** Contiene la información que no va a cambiar en el transcurso del juego.
 ```
 Contract {
