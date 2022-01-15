@@ -11,11 +11,13 @@ Game {
 	beginTime: float
 	endTime: float
 	winner: int
+        timestamp : int
 	init: func 
 	update: func
 	loop: func
 }
 ```
+## `update`
 **Contract:** Contiene la información que no va a cambiar en el transcurso del juego.
 ```
 Contract {
