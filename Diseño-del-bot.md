@@ -59,6 +59,7 @@ Se necesitaría implementar un parser que leea los archivosy genere un objecto d
 
 Ejemplo:
 A continuación se muestra una posible representación del siguiente arbol tanto en yml como en json.
+
 ![](https://i.ibb.co/D1ghv8x/Game-Game-Engine-Architecture-drawio.png)
 
 ```yml
