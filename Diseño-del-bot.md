@@ -84,36 +84,36 @@ select:
 ```json
 // Ejemplo en json
 {
-	"type": "SELECT",
-	"selector": "isWinnig",
-	"childs": [
-		{
-			"type": "SEQUENCE",
-			"childs": [
-				{
-					"type": "SELECT",
-					"selector": "hasDefense",
-					"childs": [
-						{
-							"type": "ACTION",
-							"name": "activateRoulette"
-						},
-						{
-							"type": "ACTION",
-							"name": "dummy"
-						}
-					]
-				},
-				{
-					"type": "ACTION",
-					"name": "activateRoulette",
-				}
-			]
-		},
-		{
-			"type": "ACTION",
-			"name": "activateRoulette"
-		}
-	]
+  "type": "SELECT",
+  "selector": "isWinnig",
+  "childs": [
+    {
+      "type": "SEQUENCE",
+      "childs": [
+        {
+          "type": "SELECT",
+          "selector": "hasDefense",
+          "childs": [
+            {
+              "type": "ACTION",
+              "name": "activateRoulette"
+            },
+            {
+              "type": "ACTION",
+              "name": "dummy"
+            }
+          ]
+        },
+        {
+          "type": "ACTION",
+          "name": "activateRoulette",
+        }
+      ]
+    },
+    {
+      "type": "ACTION",
+      "name": "activateRoulette"
+    }
+  ]
 }
 ```
