@@ -77,7 +77,6 @@ Player {
 Arrow {
 	angle: float
 	aspeed: float
-        direction: Vector2
 	update: func(dt)
 }
 Piece {
