@@ -39,6 +39,7 @@ Board {
 	lastUpdate: float
 	cells: Cell[][]
 	balls: Ball[][]
+	arrows: Arrow[]
 	getCell: func(i,j)
 	update: func(dt)
 }
@@ -67,7 +68,6 @@ Cell {
 Player {
 	name: str
 	id: int
-	arrow: Arrow
 	score: int
 	hand: Piece[]
 	roulette: Roulette
